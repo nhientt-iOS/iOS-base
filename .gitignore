@@ -1,0 +1,40 @@
+# Xcode generated
+*.xcodeproj
+*.xcworkspace
+*.xcuserstate
+*.xcuserdatad
+xcuserdata/
+DerivedData/
+*.moved-aside
+*.pbxuser
+!default.pbxuser
+*.mode1v3
+!default.mode1v3
+*.mode2v3
+!default.mode2v3
+*.perspectivev3
+!default.perspectivev3
+
+# Generated from templates
+**/Info.plist
+!**/Info.plist.template
+
+# Generated from project.base.yml
+**/project.yml
+!**/project.base.yml
+
+# Build config (contains secrets)
+config.env
+!config.env.example
+
+# Swift Package Manager
+.build/
+.swiftpm/
+Packages/
+Package.resolved
+
+# macOS
+.DS_Store
+
+# Claude Code scratch
+.claude-tmp-figma/
